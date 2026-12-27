@@ -2,8 +2,6 @@
 
 Power BI project focused on analyzing rooming list changes, corrections, their causes, and areas of responsibility in travel operations.
 
-> **Confidentiality note:** This portfolio version uses anonymized business information and generic labels to protect confidential company data.
-
 > **Language note:** The original dashboard was created in Russian for internal business use. The project description and analysis are presented in English for portfolio purposes.
 
 ## Project Overview
@@ -164,9 +162,3 @@ For this reason, the source data is not included in this repository.
 The original `.pbix` file is not publicly shared because it contains confidential business information and connections to internal operational data.
 
 The portfolio version includes dashboard screenshots, aggregated analytical results, and a PDF version of the report.
-
-## Confidentiality
-
-This project is presented for portfolio purposes only.
-
-Company-specific information, internal data, and sensitive operational details have been removed, anonymized, or replaced with generic labels where necessary.
