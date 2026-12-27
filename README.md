@@ -12,6 +12,14 @@ Real-world Power BI project focused on rooming list changes, corrections, root c
 
 [View project](Rooming-Operations-Analysis)
 
+### 2. Sales Report Analysis
+
+Interactive Power BI dashboard focused on sales trends, brand performance, and sales by country and continent.
+
+**Skills:** sales analysis, trend analysis, geographic analysis, data visualization, dashboard design, business reporting.
+
+[View project](Sales-Report-Analysis)
+
 ---
 
 This repository includes selected Power BI projects focused on practical business analysis and reporting.
